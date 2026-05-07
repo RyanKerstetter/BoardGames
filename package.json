@@ -1,0 +1,15 @@
+{
+  "name": "my-game-root",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "dependencies": {
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^20.19.39",
+    "@types/socket.io": "^3.0.1"
+  }
+}
